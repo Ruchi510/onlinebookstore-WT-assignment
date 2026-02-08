@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:  'Times New Roman', Times, serif;
+}
+
+body {
+  background: #dac6dc;
+}
+
+
+.navbar {
+  background: #dac6dc;
+  padding: 30px 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 60px 150px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 80px;
+  font-weight: bold;
+  color: #003366;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  font-size: 50px;
+}
+
+.nav-links li {
+  margin: 0 30px;
+}
+
+.nav-links a {
+  text-decoration: rebeccapurple;
+  color: #003366;
+  font-weight: 1500;
+}
+
+.btn-login {
+  background: #003366;
+  color: white;
+  border: none;
+  padding: 20px 36px;
+  border-radius: 16px;
+  cursor: pointer;
+  font-size: 50px;
+}
+
+
+.hero {
+  height: 700px;
+  background: url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f")
+    no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+}
+
+.hero-text {
+  background: rgba(255,255,255,0.8);
+  padding: 60px;
+  border-radius: 30px;
+
+}
+
+.hero-text h1 {
+  font-size: 80px;
+  color: #003366;
+}
+
+.hero-text span {
+    font-size: 80px;
+    font-weight: bold;
+}
+
+.hero-text p {
+    font-size: 44px;
+    margin: 50px 0;
+}
+
+.btn-shop {
+  background: orange;
+  font-size: 80px;
+  border: none;
+  padding: 24px 40px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.categories {
+  padding: 100px;
+}
+
+.categories h2 {
+  font-size: 150px;
+  margin-bottom: 10px;
+}
+.categories p{
+    font-size: 50px;
+}
+
+.category-box {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 100px;
+}
+
+.card {
+  background: white;
+  width: 400px;
+  height: 300px;
+  border-radius: 100px;
+  text-align: center;
+  padding-top: 40px;
+  font-size: 60px;
+  box-shadow: 0 50px 80px rgba(0,0,0,0.1);
+}
+
+
+.popular {
+  padding: 50px;
+  background: #9d82b9;
+}
+
+.popular-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 80px;
+}
+
+.btn-view {
+  padding: 16px 30px;
+  border: none;
+  background: lightblue;
+  border-radius: 16px;
+  cursor: pointer;
+  font-size: 60px;
+}
+
+.book-list {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 60px;
+}
+
+.book-card {
+  background: white;
+  width: 800px;
+  height: 800px;
+  border-radius: 30px;
+  padding: 60px;
+  text-align: center;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.15);
+  font-size: 40px;
+}
+
+.book-card img {
+  width: 100%;
+  height: 500px;
+  border-radius: 20px;
+}
+
+.book-card h3 {
+  margin: 24px 0 10px;
+}
+
+.book-card button {
+  margin-top: 10px;
+  background: orange;
+  border: none;
+  padding: 10px;
+  width: 80%;
+  border-radius: 90px;
+  cursor: pointer;
+  font-size: 30px;
+}
+
+
+.footer {
+  background: #003366;
+  color: white;
+  padding: 40px;
+  display: flex;
+  justify-content: space-around;
+  margin-top: 1px;
+  font-size: 60px;
+}
